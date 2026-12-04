@@ -75,6 +75,9 @@ public import Langlib.Classes.ContextFree.Pumping.UnitElimination
 public import Langlib.Classes.ContextFree.Pumping.Utils
 public import Langlib.Classes.ContextFree.Pumping.toMathlib
 public import Langlib.Classes.ContextFree.Structure.ChomskySchuetzenberger
+public import Langlib.Classes.ContextFree.Structure.Parikh.Goldstine
+public import Langlib.Classes.ContextFree.Structure.Parikh
+public import Langlib.Classes.ContextFree.Structure.Semilinear
 public import Langlib.Classes.ContextSensitive.Basics.ErasingImage
 public import Langlib.Classes.ContextSensitive.Basics.FiniteAlphabet
 public import Langlib.Classes.ContextSensitive.Basics.NonContracting
