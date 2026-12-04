@@ -92,26 +92,6 @@ Additional CSL results:
 
 - [Terminal bijections](src/Langlib/Classes/ContextSensitive/Closure/Bijection.lean)
 
-### Palomar challenge
-
-The repository root contains a Palomar statement/proof split:
-
-- [`Challenge.lean`](Challenge.lean) imports only Mathlib and gives transparent
-  definitions plus the theorem statements for the grammar hierarchy, automata
-  characterizations, strict inclusions, Linear/DPDA incomparability, and the
-  closure table above.
-- [`Solution.lean`](Solution.lean) imports `Langlib`, whose existing declarations
-  supply the proofs registered in [`comparator.json`](comparator.json).
-
-The challenge intentionally excludes the decidability results for this submission.
-Its scope also reflects the current limits of the library: indexed languages are
-defined by indexed grammars, but nested-stack automata and their characterization
-are not yet formalized; linear languages currently have only their grammar
-characterization; deterministic LBAs are included in nondeterministic LBAs, but the
-reverse inclusion is not claimed; and the recursive-language class is presented by
-always-halting Mathlib `TM0` machines rather than by a second, proved-equivalent
-tape-machine model.
-
 ### Decidability
 
 Membership is the uniform word problem for a concrete presentation: the input is a
@@ -134,19 +114,6 @@ equivalence problems for the indicated standard presentation.
 | Context-sensitive | ✓ [🔗](src/Langlib/Classes/ContextSensitive/Decidability/Characterization.lean) | ✗ | ✗ | ✗ |
 | Recursive | ✓ [🔗](src/Langlib/Classes/Recursive/Decidability/Membership.lean) | ✗ [🔗](src/Langlib/Classes/Recursive/Decidability/Emptiness.lean) | ✗ [🔗](src/Langlib/Classes/Recursive/Decidability/Universality.lean) | ✗ [🔗](src/Langlib/Classes/Recursive/Decidability/Equivalence.lean) |
 | Recursively enumerable | ✗ [🔗](src/Langlib/Classes/RecursivelyEnumerable/Decidability/Membership.lean) | ✗ [🔗](src/Langlib/Classes/RecursivelyEnumerable/Decidability/Emptiness.lean) | ✗ [🔗](src/Langlib/Classes/RecursivelyEnumerable/Decidability/Universality.lean) | ✗ [🔗](src/Langlib/Classes/RecursivelyEnumerable/Decidability/Equivalence.lean) |
-
-For Recursive membership, the input program is promised to be an always-halting
-decider.  The linked theorem supplies one universal evaluator taking the raw program
-code and word jointly, proves that it halts and is correct under that promise, and
-shows that valid codes present exactly the recursive languages over every finite
-computably encoded alphabet.  Emptiness, universality, and equivalence are
-undecidable for this presentation over every nonempty computably encoded alphabet;
-nonemptiness is optimal because an empty alphabet has only the empty word.  The
-separate diagonal result
-[🔗](src/Langlib/Classes/Recursive/Decidability/UniformMembership.lean) says that
-these semantically valid programs cannot instead be replaced by an adequate
-`Primcodable` type on which membership is total for every raw code; that is a
-different, stronger requirement.
 
 ## How To Use The Library
 
