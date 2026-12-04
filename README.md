@@ -101,6 +101,8 @@ Additional CFL results:
 - [Terminal permutations](src/Langlib/Classes/ContextFree/Closure/Permutation.lean)
 - [Prefix](src/Langlib/Classes/ContextFree/Closure/Prefix.lean)
 - [Suffix](src/Langlib/Classes/ContextFree/Closure/Suffix.lean)
+- [2-Greibach normal form](src/Langlib/Classes/ContextFree/NormalForms/GreibachNormalForm.lean)
+- [Chomsky–Schützenberger representation theorem](src/Langlib/Classes/ContextFree/Structure/ChomskySchuetzenberger.lean)
 
 Additional CSL results:
 

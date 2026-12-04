@@ -63,6 +63,7 @@ public import Langlib.Classes.ContextFree.Inclusion.StrictIndexed
 public import Langlib.Classes.ContextFree.Inclusion.StrictRecursivelyEnumerable
 public import Langlib.Classes.ContextFree.NormalForms.ChomskyNormalForm
 public import Langlib.Classes.ContextFree.NormalForms.ChomskyNormalFormTranslation
+public import Langlib.Classes.ContextFree.NormalForms.GreibachNormalForm
 public import Langlib.Classes.ContextFree.Pumping.ChomskyCountingSteps
 public import Langlib.Classes.ContextFree.Pumping.CountingSteps
 public import Langlib.Classes.ContextFree.Pumping.EpsilonElimination
@@ -73,6 +74,7 @@ public import Langlib.Classes.ContextFree.Pumping.TerminalRestriction
 public import Langlib.Classes.ContextFree.Pumping.UnitElimination
 public import Langlib.Classes.ContextFree.Pumping.Utils
 public import Langlib.Classes.ContextFree.Pumping.toMathlib
+public import Langlib.Classes.ContextFree.Structure.ChomskySchuetzenberger
 public import Langlib.Classes.ContextSensitive.Basics.ErasingImage
 public import Langlib.Classes.ContextSensitive.Basics.FiniteAlphabet
 public import Langlib.Classes.ContextSensitive.Basics.NonContracting
