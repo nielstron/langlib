@@ -159,7 +159,17 @@ public import Langlib.Classes.Indexed.Inclusion.StrictContextSensitive
 public import Langlib.Classes.LR.Closure.Bijection
 public import Langlib.Classes.LR.Examples.AnBn
 public import Langlib.Classes.Linear.Basics.Map
+public import Langlib.Classes.Linear.Closure.Complement
 public import Langlib.Classes.Linear.Closure.Concatenation
+public import Langlib.Classes.Linear.Closure.Homomorphism
+public import Langlib.Classes.Linear.Closure.Intersection
+public import Langlib.Classes.Linear.Closure.IntersectionRegular
+public import Langlib.Classes.Linear.Closure.InverseHomomorphism
+public import Langlib.Classes.Linear.Closure.Quotient
+public import Langlib.Classes.Linear.Closure.QuotientRegular
+public import Langlib.Classes.Linear.Closure.Reverse
+public import Langlib.Classes.Linear.Closure.Star
+public import Langlib.Classes.Linear.Closure.Substitution
 public import Langlib.Classes.Linear.Closure.Union
 public import Langlib.Classes.Linear.Definition
 public import Langlib.Classes.Linear.Examples.AbcPositive
