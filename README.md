@@ -50,11 +50,6 @@ classes.
 - Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictLinear.lean) Linear ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictUltralinear.lean) Ultralinear [🔗](src/Langlib/Classes/Ultralinear/Definition.lean) ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictContextFree.lean) Context-free
 - 0-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/ZeroTurnRegular.lean) Regular, 1-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Linear.lean) Linear, and Finite-turn PDA [🔗](src/Langlib/Automata/FiniteTurn/Definition.lean) ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Ultralinear.lean) Ultralinear
 - Linear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Linear/Inclusion/DeterministicContextFree.lean), and Ultralinear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Ultralinear/Inclusion/DeterministicContextFree.lean).
-- Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictRecursive.lean) Recursive (⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictRecursivelyEnumerable.lean) RE).
-- Linear ⊊ [🔗](src/Langlib/Classes/Linear/Inclusion/StrictRecursive.lean) Recursive (⊊ [🔗](src/Langlib/Classes/Linear/Inclusion/StrictRecursivelyEnumerable.lean) RE).
-- Context-free ⊊ [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictRecursive.lean) Recursive.
-- Indexed ⊊ [🔗](src/Langlib/Classes/Indexed/Inclusion/StrictRecursive.lean) Recursive.
-- DLBA ⊊ [🔗](src/Langlib/Automata/DeterministicLinearBounded/Inclusion/StrictRecursive.lean) Recursive.
 
 ### Closure
 
