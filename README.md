@@ -94,6 +94,8 @@ over the finite alphabet assumptions required by their definitions.
 Additional DCFL results:
 
 - [Union with a regular language](src/Langlib/Classes/DeterministicContextFree/Closure/UnionRegular.lean)
+- [Deterministic linear grammars (`Linear ∩ LR(k)`) ⇔ 1-turn DPDAs](src/Langlib/Classes/DeterministicLinear/Equivalence/OneTurnDPDA.lean)
+- [Deterministic finite-turn DPDAs (`k`-turn & finite-turn) ⊊ DCFL](src/Langlib/Classes/DeterministicLinear/Inclusion/FiniteTurnStrictDCF.lean)
 
 Additional CFL results:
 
