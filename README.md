@@ -59,7 +59,8 @@ over every finite alphabet with at least 4 elements.
 **Additional results**
 
 - Context Free Languages ⇔ [🔗](src/Langlib/Grammars/ContextFree/MathlibCFG.lean) Mathlib's `IsContextFree`.
-- Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictLinear.lean) Linear ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictUltralinear.lean) Ultralinear [🔗](src/Langlib/Classes/Ultralinear/Definition.lean) ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictContextFree.lean) Context-free (with 0-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/ZeroTurnRegular.lean) Regular, 1-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Linear.lean) Linear, and Finite-turn PDA [🔗](src/Langlib/Automata/FiniteTurn/Definition.lean) ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Ultralinear.lean) Ultralinear).
+- Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictLinear.lean) Linear ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictUltralinear.lean) Ultralinear [🔗](src/Langlib/Classes/Ultralinear/Definition.lean) ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictContextFree.lean) Context-free
+- 0-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/ZeroTurnRegular.lean) Regular, 1-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Linear.lean) Linear, and Finite-turn PDA [🔗](src/Langlib/Automata/FiniteTurn/Definition.lean) ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Ultralinear.lean) Ultralinear
 - Linear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Linear/Inclusion/DeterministicContextFree.lean), and Ultralinear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Ultralinear/Inclusion/DeterministicContextFree.lean).
 - Regular ⊆ [🔗](src/Langlib/Classes/Regular/Inclusion/Recursive.lean) Recursive.
 - Context-free ⊆ [🔗](src/Langlib/Classes/ContextFree/Inclusion/Recursive.lean) Recursive.
