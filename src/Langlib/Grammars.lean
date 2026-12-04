@@ -176,6 +176,7 @@ public import Langlib.Grammars.NonContracting.Equivalence.ContextSensitiveGenera
 public import Langlib.Grammars.NonContracting.ErasingImage
 public import Langlib.Grammars.RightRegular.Definition
 public import Langlib.Grammars.RightRegular.UnrestrictedCharacterization
+public import Langlib.Grammars.Ultralinear.Definition
 public import Langlib.Grammars.Unrestricted.Definition
 public import Langlib.Grammars.Unrestricted.FiniteNonterminals
 public import Langlib.Grammars.Unrestricted.InverseHomomorphism
