@@ -43,18 +43,6 @@ classes.
 |  |  |  | ⊊ [🔗](src/Langlib/Classes/Recursive/Inclusion/StrictRecursivelyEnumerable.lean)  |
 | Recursively Enumerable | Unrestricted [🔗](src/Langlib/Grammars/Unrestricted/Definition.lean) | ⇔ [🔗](src/Langlib/Automata/Turing/Equivalence/RecursivelyEnumerable.lean) | Turing-machines [🔗](src/Langlib/Automata/Turing/Definition.lean) |
 
-The strict inclusion Indexed ⊊ CS is formalized for finite alphabets with at least 2
-elements. The underlying inclusion Indexed ⊆ CS
-[🔗](src/Langlib/Classes/Indexed/Inclusion/ContextSensitive.lean) holds over every
-terminal type.
-
-All headline strict-inclusion theorems quantify over an arbitrary finite terminal
-alphabet: at least 2 elements for RG ⊊ Linear, RG ⊊ DCF, and Indexed ⊊ CS;
-at least 3 elements for DCF ⊊ CF and CF ⊊ Indexed; at least 4 elements for
-Linear ⊊ CF; and at least 1 element for CS ⊊ Recursive and Recursive ⊊ RE.
-Linear and DPDA-recognizable languages are
-[incomparable](src/Langlib/Classes/Linear/Inclusion/DeterministicContextFree.lean)
-over every finite alphabet with at least 4 elements.
 
 **Additional results**
 
