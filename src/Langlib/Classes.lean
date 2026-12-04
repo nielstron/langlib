@@ -60,6 +60,7 @@ public import Langlib.Classes.ContextFree.Inclusion.Recursive
 public import Langlib.Classes.ContextFree.Inclusion.RecursivelyEnumerable
 public import Langlib.Classes.ContextFree.Inclusion.StrictContextSensitive
 public import Langlib.Classes.ContextFree.Inclusion.StrictIndexed
+public import Langlib.Classes.ContextFree.Inclusion.StrictRecursive
 public import Langlib.Classes.ContextFree.Inclusion.StrictRecursivelyEnumerable
 public import Langlib.Classes.ContextFree.NormalForms.ChomskyNormalForm
 public import Langlib.Classes.ContextFree.NormalForms.ChomskyNormalFormTranslation
@@ -167,6 +168,7 @@ public import Langlib.Classes.Indexed.Examples.AnBnCn
 public import Langlib.Classes.Indexed.Examples.SingletonWord
 public import Langlib.Classes.Indexed.Inclusion.ContextSensitive
 public import Langlib.Classes.Indexed.Inclusion.StrictContextSensitive
+public import Langlib.Classes.Indexed.Inclusion.StrictRecursive
 public import Langlib.Classes.LR.Closure.Bijection
 public import Langlib.Classes.LR.Examples.AnBn
 public import Langlib.Classes.Linear.Basics.Map
@@ -191,6 +193,8 @@ public import Langlib.Classes.Linear.Inclusion.ContextFree
 public import Langlib.Classes.Linear.Inclusion.DeterministicContextFree
 public import Langlib.Classes.Linear.Inclusion.RecursivelyEnumerable
 public import Langlib.Classes.Linear.Inclusion.StrictContextFree
+public import Langlib.Classes.Linear.Inclusion.StrictRecursive
+public import Langlib.Classes.Linear.Inclusion.StrictRecursivelyEnumerable
 public import Langlib.Classes.Linear.Pumping.Pumping
 public import Langlib.Classes.Linear.Pumping.Spine
 public import Langlib.Classes.Recursive.Basics.Elementary
@@ -220,6 +224,7 @@ public import Langlib.Classes.Recursive.Examples.SingletonWord
 public import Langlib.Classes.Recursive.Inclusion.ByTapeFromComputable
 public import Langlib.Classes.Recursive.Inclusion.RecursivelyEnumerable
 public import Langlib.Classes.Recursive.Inclusion.StrictRecursivelyEnumerable
+public import Langlib.Classes.Recursive.Inclusion.StrictTuringMachine
 public import Langlib.Classes.RecursivelyEnumerable.Basics.Lifting
 public import Langlib.Classes.RecursivelyEnumerable.Closure.Bijection
 public import Langlib.Classes.RecursivelyEnumerable.Closure.Complement
@@ -280,6 +285,8 @@ public import Langlib.Classes.Regular.Inclusion.StrictContextFree
 public import Langlib.Classes.Regular.Inclusion.StrictDeterministicContextFree
 public import Langlib.Classes.Regular.Inclusion.StrictLR
 public import Langlib.Classes.Regular.Inclusion.StrictLinear
+public import Langlib.Classes.Regular.Inclusion.StrictRecursive
+public import Langlib.Classes.Regular.Inclusion.StrictRecursivelyEnumerable
 public import Langlib.Classes.Ultralinear.Closure.Concatenation
 public import Langlib.Classes.Ultralinear.Closure.Map
 public import Langlib.Classes.Ultralinear.Closure.Reverse

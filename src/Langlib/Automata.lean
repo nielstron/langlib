@@ -8,6 +8,7 @@ public import Langlib.Automata.DeterministicFiniteTurn.Definition
 public import Langlib.Automata.DeterministicFiniteTurn.QuotientRegular
 public import Langlib.Automata.DeterministicLinearBounded.Definition
 public import Langlib.Automata.DeterministicLinearBounded.Inclusion.LinearBounded
+public import Langlib.Automata.DeterministicLinearBounded.Inclusion.StrictRecursive
 public import Langlib.Automata.DeterministicLinearBounded.Inclusion.TuringMachine
 public import Langlib.Automata.DeterministicPushdown.Basics.Determinism
 public import Langlib.Automata.DeterministicPushdown.Basics.Total
@@ -76,6 +77,7 @@ public import Langlib.Automata.LinearBounded.Equivalence.LBAToCSG.Soundness
 public import Langlib.Automata.LinearBounded.Equivalence.LBAToCSG
 public import Langlib.Automata.LinearBounded.FiniteReachabilityCounting
 public import Langlib.Automata.LinearBounded.Inclusion.Recursive
+public import Langlib.Automata.LinearBounded.Inclusion.StrictTuringMachine
 public import Langlib.Automata.LinearBounded.Inclusion.TuringMachine
 public import Langlib.Automata.LinearBounded.Packing
 public import Langlib.Automata.LinearBounded.Positive
@@ -86,6 +88,8 @@ public import Langlib.Automata.NestedStack.Definition
 public import Langlib.Automata.NestedStack.Equivalence.Indexed
 public import Langlib.Automata.NestedStack.Equivalence.IndexedToNSA
 public import Langlib.Automata.NestedStack.Equivalence.NSAToIndexed
+public import Langlib.Automata.NestedStack.Inclusion.LinearBounded
+public import Langlib.Automata.NestedStack.Inclusion.StrictLinearBounded
 public import Langlib.Automata.Pushdown.Basics.CountingStepsLeftmost
 public import Langlib.Automata.Pushdown.Basics.FinalStateEmptyStack
 public import Langlib.Automata.Pushdown.Basics.Leftmost
@@ -93,6 +97,9 @@ public import Langlib.Automata.Pushdown.Definition
 public import Langlib.Automata.Pushdown.Equivalence.ContextFree.CFGToPDA
 public import Langlib.Automata.Pushdown.Equivalence.ContextFree.PDAToCFG
 public import Langlib.Automata.Pushdown.Equivalence.ContextFree
+public import Langlib.Automata.Pushdown.Inclusion.NestedStack
+public import Langlib.Automata.Pushdown.Inclusion.StrictLinearBounded
+public import Langlib.Automata.Pushdown.Inclusion.StrictNestedStack
 public import Langlib.Automata.Recursive.Basic.TapeCharacterization
 public import Langlib.Automata.Recursive.Equivalence.TapeCharacterization
 public import Langlib.Automata.Turing.DSL.CodeToTMDirect

@@ -34,13 +34,13 @@ classes.
 | Deterministic context-free | LR(k) [🔗](src/Langlib/Grammars/LR/Definition.lean) | ⇔ [🔗](src/Langlib/Grammars/LR/Equivalence.lean) | Deterministic Pushdown Automata [🔗](src/Langlib/Automata/DeterministicPushdown/Definition.lean) |
 | | ⊊ [🔗](src/Langlib/Grammars/LR/Inclusion/StrictContextFree.lean) |  | ⊊ [🔗](src/Langlib/Automata/DeterministicPushdown/Inclusion/StrictPushdown.lean) |
 | Context-free | Context-free [🔗](src/Langlib/Grammars/ContextFree/Definition.lean) | ⇔ [🔗](src/Langlib/Automata/Pushdown/Equivalence/ContextFree.lean) | Pushdown Automata [🔗](src/Langlib/Automata/Pushdown/Definition.lean) (Final State ⇔ [🔗](src/Langlib/Automata/Pushdown/Basics/FinalStateEmptyStack.lean) Empty Stack) |
-| | ⊊ [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictIndexed.lean) (⊊ CS [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictContextSensitive.lean))|  | ⊊ |
+| | ⊊ [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictIndexed.lean) (⊊ CS [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictContextSensitive.lean)) |  | ⊊ [🔗](src/Langlib/Automata/Pushdown/Inclusion/StrictNestedStack.lean) (⊊ LBA [🔗](src/Langlib/Automata/Pushdown/Inclusion/StrictLinearBounded.lean)) |
 | Indexed | Indexed [🔗](src/Langlib/Grammars/Indexed/Definition.lean) | ⇔ [🔗](src/Langlib/Automata/NestedStack/Equivalence/Indexed.lean) | Nested Stack Automata [🔗](src/Langlib/Automata/NestedStack/Definition.lean) (Final State ⇔ [🔗](src/Langlib/Automata/NestedStack/Basics/FinalStateEmptyStack.lean) Empty Stack) |
-| | ⊊ [🔗](src/Langlib/Classes/Indexed/Inclusion/StrictContextSensitive.lean) |  | ⊊ |
+| | ⊊ [🔗](src/Langlib/Classes/Indexed/Inclusion/StrictContextSensitive.lean) |  | ⊊ [🔗](src/Langlib/Automata/NestedStack/Inclusion/StrictLinearBounded.lean) |
 | Context-sensitive | Context-sensitive [🔗](src/Langlib/Grammars/ContextSensitive/Definition.lean) (Non-erasing ⇔ [🔗](src/Langlib/Grammars/NonContracting/Equivalence/ContextSensitiveGeneral.lean) Non-contracting [🔗](src/Langlib/Grammars/NonContracting/Definition.lean)) | ⇔ [🔗](src/Langlib/Automata/LinearBounded/Equivalence/ContextSensitive.lean) | Linear Bounded Automaton [🔗](src/Langlib/Automata/LinearBounded/Definition.lean) (DLBA [🔗](src/Langlib/Automata/DeterministicLinearBounded/Definition.lean) ⇔? NLBA (⊆ [🔗](src/Langlib/Automata/DeterministicLinearBounded/Inclusion/LinearBounded.lean))) |
-|  |  |  | ⊊ [🔗](src/Langlib/Automata/LinearBounded/Inclusion/Recursive.lean) |
-| Recursive |  ⊊ [🔗](src/Langlib/Classes/ContextSensitive/Inclusion/StrictRecursivelyEnumerable.lean) (⊆ [🔗](src/Langlib/Classes/ContextSensitive/Inclusion/RecursivelyEnumerable.lean)) | | Turing-machines with halting deciders [🔗](src/Langlib/Classes/Recursive/Definition.lean) |
-|  |  |  | ⊊ [🔗](src/Langlib/Classes/Recursive/Inclusion/StrictRecursivelyEnumerable.lean)  |
+|  |  |  | ⊊ [🔗](src/Langlib/Automata/LinearBounded/Inclusion/Recursive.lean) (⊊ TM [🔗](src/Langlib/Automata/LinearBounded/Inclusion/StrictTuringMachine.lean)) |
+| Recursive |  ⊊ [🔗](src/Langlib/Classes/ContextSensitive/Inclusion/StrictRecursivelyEnumerable.lean) | | Turing-machines with halting deciders [🔗](src/Langlib/Classes/Recursive/Definition.lean) |
+|  |  |  | ⊊ [🔗](src/Langlib/Classes/Recursive/Inclusion/StrictTuringMachine.lean) (⊊ RE [🔗](src/Langlib/Classes/Recursive/Inclusion/StrictRecursivelyEnumerable.lean)) |
 | Recursively Enumerable | Unrestricted [🔗](src/Langlib/Grammars/Unrestricted/Definition.lean) | ⇔ [🔗](src/Langlib/Automata/Turing/Equivalence/RecursivelyEnumerable.lean) | Turing-machines [🔗](src/Langlib/Automata/Turing/Definition.lean) |
 
 
@@ -50,8 +50,11 @@ classes.
 - Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictLinear.lean) Linear ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictUltralinear.lean) Ultralinear [🔗](src/Langlib/Classes/Ultralinear/Definition.lean) ⊊ [🔗](src/Langlib/Classes/Ultralinear/Inclusion/StrictContextFree.lean) Context-free
 - 0-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/ZeroTurnRegular.lean) Regular, 1-turn PDA ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Linear.lean) Linear, and Finite-turn PDA [🔗](src/Langlib/Automata/FiniteTurn/Definition.lean) ⇔ [🔗](src/Langlib/Automata/FiniteTurn/Equivalence/Ultralinear.lean) Ultralinear
 - Linear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Linear/Inclusion/DeterministicContextFree.lean), and Ultralinear and DPDA-recognizable languages are incomparable [🔗](src/Langlib/Classes/Ultralinear/Inclusion/DeterministicContextFree.lean).
-- Regular ⊆ [🔗](src/Langlib/Classes/Regular/Inclusion/Recursive.lean) Recursive.
-- Context-free ⊆ [🔗](src/Langlib/Classes/ContextFree/Inclusion/Recursive.lean) Recursive.
+- Regular ⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictRecursive.lean) Recursive (⊊ [🔗](src/Langlib/Classes/Regular/Inclusion/StrictRecursivelyEnumerable.lean) RE).
+- Linear ⊊ [🔗](src/Langlib/Classes/Linear/Inclusion/StrictRecursive.lean) Recursive (⊊ [🔗](src/Langlib/Classes/Linear/Inclusion/StrictRecursivelyEnumerable.lean) RE).
+- Context-free ⊊ [🔗](src/Langlib/Classes/ContextFree/Inclusion/StrictRecursive.lean) Recursive.
+- Indexed ⊊ [🔗](src/Langlib/Classes/Indexed/Inclusion/StrictRecursive.lean) Recursive.
+- DLBA ⊊ [🔗](src/Langlib/Automata/DeterministicLinearBounded/Inclusion/StrictRecursive.lean) Recursive.
 
 ### Closure
 

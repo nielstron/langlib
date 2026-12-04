@@ -32,7 +32,7 @@ This page is a catalog of the library's results.
 - [LR(k) = DPDA](results/lr-equals-dpda.html) — for every fixed positive `k`, and for the existential finite-lookahead class.
 - [Regular grammars = DFA languages](results/regular-equals-dfa.html) — and left-regular ⇔ right-regular grammars.
 - [PDA = CFG](results/pda-equals-cfg.html) — pushdown automata recognize exactly the context-free languages; final-state vs. empty-stack acceptance agree.
-- [CSL = LBA](results/lba-context-sensitive.html) — context-sensitive grammars and linear bounded automata recognize exactly the same languages (the Myhill–Kuroda theorem); plus NLBA languages ⊆ Turing-machine languages.
+- [CSL = LBA](results/lba-context-sensitive.html) — context-sensitive grammars and linear bounded automata recognize exactly the same languages (the Myhill–Kuroda theorem); plus NLBA languages ⊊ Turing-machine languages (`LBA_strict_subclass_TM_of_card`).
 - [TM = RE](results/tm-equals-re.html) — Turing machines recognize exactly the recursively enumerable (unrestricted-grammar) languages.
 - [Langlib's `is_CF` = Mathlib's `IsContextFree`](results/context-free-equals-mathlib.html) — plus a verified Chomsky normal form.
 
@@ -55,7 +55,7 @@ This page is a catalog of the library's results.
 - [LR(k) = DPDA](results/lr-equals-dpda.html) — a direct equivalence between the grammar and automaton presentations.
 - [DCFL is closed under complement](results/dcfl-closed-under-complement.html) — the marquee result.
 - [DPDA totalization](results/dpda-totalization.html) — the always-halting deciding-DPDA construction that powers it.
-- DCFL ⊊ CFL: `DCF_subclass_CF`.
+- DCFL ⊊ CFL: `DCF_strict_subclass_CF_of_card` (inclusion: `DCF_subclass_CF`).
 - [Closure properties (full picture)](results/dcfl-closure-properties.html) — closed under complement (and ∩/∪ with a regular language), but **not** under union, intersection, concatenation, star, homomorphism, substitution, or quotient.
 
 ## Context-free languages (CFL)
@@ -90,7 +90,7 @@ This page is a catalog of the library's results.
 - [Non-contracting and non-erasing context-sensitive grammars](results/noncontracting-equals-context-sensitive.html) — Langlib defines CS as non-contracting; the equivalence with the non-erasing form is only partially formalized.
 - [CSL = LBA: context-sensitive grammars and linear bounded automata recognize the same languages](results/lba-context-sensitive.html) (the Myhill–Kuroda theorem).
 - [Indexed ⊆ context-sensitive](results/indexed-subset-context-sensitive.html) — the finite normal-form Aho simulation and its `21|w|` scheduler bound.
-- CF ⊆ CS: `CF_subclass_CS`.
+- CF ⊊ CS: `CF_strict_subclass_CS` (inclusion: `CF_subclass_CS`).
 - Closure: ε-free homomorphism — `CS_closedUnderEpsFreeHomomorphism`; arbitrary homomorphism — **No** (`CS_notClosedUnderHomomorphism`); reverse — `CS_closedUnderReverse`; terminal bijections — `CS_bijemap_iff_CS`.
 
 ## Recursive (decidable) languages
