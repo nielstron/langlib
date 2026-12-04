@@ -261,6 +261,18 @@ public import Langlib.Classes.Regular.Inclusion.StrictContextFree
 public import Langlib.Classes.Regular.Inclusion.StrictDeterministicContextFree
 public import Langlib.Classes.Regular.Inclusion.StrictLR
 public import Langlib.Classes.Regular.Inclusion.StrictLinear
+public import Langlib.Classes.Ultralinear.Closure.Concatenation
+public import Langlib.Classes.Ultralinear.Closure.Map
+public import Langlib.Classes.Ultralinear.Closure.Reverse
+public import Langlib.Classes.Ultralinear.Closure.Star
+public import Langlib.Classes.Ultralinear.Closure.Union
+public import Langlib.Classes.Ultralinear.Definition
+public import Langlib.Classes.Ultralinear.Inclusion.ContextFree
+public import Langlib.Classes.Ultralinear.Inclusion.DeterministicContextFree
+public import Langlib.Classes.Ultralinear.Inclusion.Linear
+public import Langlib.Classes.Ultralinear.Inclusion.QuotientNumeratorNotUltralinear
+public import Langlib.Classes.Ultralinear.Inclusion.StrictContextFree
+public import Langlib.Classes.Ultralinear.Inclusion.StrictUltralinear
 import Mathlib.Data.EReal.Operations
 import Mathlib.Data.Sym.Sym2.Init
 import Mathlib.Topology.MetricSpace.Bounded

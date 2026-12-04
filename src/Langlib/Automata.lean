@@ -27,6 +27,16 @@ public import Langlib.Automata.FiniteState.Equivalence.Determinization
 public import Langlib.Automata.FiniteState.Equivalence.Regular
 public import Langlib.Automata.FiniteState.Inclusion.DeterministicPushdown
 public import Langlib.Automata.FiniteState.Inclusion.StrictDeterministicPushdown
+public import Langlib.Automata.FiniteTurn.Core
+public import Langlib.Automata.FiniteTurn.Definition
+public import Langlib.Automata.FiniteTurn.Equivalence.Binarize
+public import Langlib.Automata.FiniteTurn.Equivalence.GrammarToPDA
+public import Langlib.Automata.FiniteTurn.Equivalence.Linear
+public import Langlib.Automata.FiniteTurn.Equivalence.PDAToGrammar
+public import Langlib.Automata.FiniteTurn.Equivalence.Ultralinear
+public import Langlib.Automata.FiniteTurn.FinalStateEmptyStack
+public import Langlib.Automata.FiniteTurn.StampTurns
+public import Langlib.Automata.FiniteTurn.ZeroTurnRegular
 public import Langlib.Automata.LinearBounded.CertifiedRowSystem.Complement.BootCorrectness
 public import Langlib.Automata.LinearBounded.CertifiedRowSystem.Complement.CanonicalRows
 public import Langlib.Automata.LinearBounded.CertifiedRowSystem.Complement.CanonicalRuns
