@@ -68,6 +68,11 @@ public import Langlib.Automata.LinearBounded.Packing
 public import Langlib.Automata.LinearBounded.Positive
 public import Langlib.Automata.LinearBounded.RowEnumeration
 public import Langlib.Automata.LinearBounded.RowNumeral
+public import Langlib.Automata.NestedStack.Basics.FinalStateEmptyStack
+public import Langlib.Automata.NestedStack.Definition
+public import Langlib.Automata.NestedStack.Equivalence.Indexed
+public import Langlib.Automata.NestedStack.Equivalence.IndexedToNSA
+public import Langlib.Automata.NestedStack.Equivalence.NSAToIndexed
 public import Langlib.Automata.Pushdown.Basics.CountingStepsLeftmost
 public import Langlib.Automata.Pushdown.Basics.FinalStateEmptyStack
 public import Langlib.Automata.Pushdown.Basics.Leftmost
