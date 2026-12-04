@@ -3,6 +3,9 @@ module -- shake: keep-all
 --! Auto-generated import hub for the langlib automata.
 --  Run `scripts/generate_import_hub.py --hub automata` to regenerate.
 
+public import Langlib.Automata.DeterministicFiniteTurn.Closure
+public import Langlib.Automata.DeterministicFiniteTurn.Definition
+public import Langlib.Automata.DeterministicFiniteTurn.QuotientRegular
 public import Langlib.Automata.DeterministicLinearBounded.Definition
 public import Langlib.Automata.DeterministicLinearBounded.Inclusion.LinearBounded
 public import Langlib.Automata.DeterministicLinearBounded.Inclusion.TuringMachine

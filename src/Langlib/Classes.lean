@@ -132,6 +132,15 @@ public import Langlib.Classes.DeterministicContextFree.Examples.BnAnPosStarB
 public import Langlib.Classes.DeterministicContextFree.Examples.SingletonWord
 public import Langlib.Classes.DeterministicContextFree.Inclusion.ContextFree
 public import Langlib.Classes.DeterministicContextFree.Inclusion.StrictContextFree
+public import Langlib.Classes.DeterministicLinear.Closure.Closure
+public import Langlib.Classes.DeterministicLinear.Definition
+public import Langlib.Classes.DeterministicLinear.Equivalence.LinearLRToOneTurn
+public import Langlib.Classes.DeterministicLinear.Equivalence.OneTurnDPDA
+public import Langlib.Classes.DeterministicLinear.Equivalence.OneTurnToLinearLR
+public import Langlib.Classes.DeterministicLinear.Inclusion.FiniteTurnStrictDCF
+public import Langlib.Classes.DeterministicLinear.Inclusion.Regular
+public import Langlib.Classes.DeterministicLinear.Inclusion.StrictDeterministicContextFree
+public import Langlib.Classes.DeterministicLinear.Inclusion.StrictLinear
 public import Langlib.Classes.Indexed.Basics.Elementary
 public import Langlib.Classes.Indexed.Basics.FiniteAlphabet
 public import Langlib.Classes.Indexed.Basics.FiniteSupport
