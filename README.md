@@ -85,6 +85,7 @@ Additional CFL results:
 - [Suffix](src/Langlib/Classes/ContextFree/Closure/Suffix.lean)
 - [2-Greibach normal form](src/Langlib/Classes/ContextFree/NormalForms/GreibachNormalForm.lean)
 - [Chomsky–Schützenberger representation theorem](src/Langlib/Classes/ContextFree/Structure/ChomskySchuetzenberger.lean)
+- [Parikh's theorem & semilinear sets](src/Langlib/Classes/ContextFree/Structure/Parikh.lean)
 
 Additional CSL results:
 
